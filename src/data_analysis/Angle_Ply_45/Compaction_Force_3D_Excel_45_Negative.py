@@ -13,13 +13,12 @@ from mpl_toolkits.mplot3d.art3d import Line3DCollection
 # ============================================================
 
 excel_file = (
-    r"C:\Users\mdprinc\OneDrive - Oklahoma A and M System\Desktop\Fall_2026\Research_CRAFT\11_10_2026_Force_Data_Analysis\Angle_Ply_45\Updated_File_And_Data\Layer_2\Layer_2.xlsx"
+    r"C:\UsersC:\Users\Folder_name\File_Name\Layer_Name.xlsx"
 
 )
 
 save_folder = (
-    r"C:\Users\mdprinc\OneDrive - Oklahoma A and M System\Desktop\Fall_2026\Research_CRAFT\11_10_2026_Force_Data_Analysis\Angle_Ply_45\Updated_File_And_Data\Layer_2"
-    r"\11_25_2026_3D_Force_Plots_45_Layer_2"
+    r"C:\Users\Folder_name\File_Name"
 )
 
 os.makedirs(save_folder, exist_ok=True)
