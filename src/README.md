@@ -29,7 +29,7 @@ Before executing any physical robot motion, verify the generated trajectories, c
 ## Framework Workflow
 
 ```mermaid
-graph TD
+graph LR
     A["Human-Guided Demonstration and Recording"]
     B["Reference Path Regularization"]
     C["Neighboring Tow Path Generation"]
