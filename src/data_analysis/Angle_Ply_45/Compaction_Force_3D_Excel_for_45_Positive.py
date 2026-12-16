@@ -12,20 +12,6 @@ from mpl_toolkits.mplot3d.art3d import Line3DCollection
 # 1. FILE PATHS
 # ============================================================
 
-folder = (
-    r"C:\Users\mdprinc\OneDrive - Oklahoma A and M System\Desktop\Fall_2026\Research_CRAFT\11_10_2026_Force_Data_Analysis\Angle_Ply_45\Updated_File_And_Data\Layer_3"
-
-)
-
-excel_file = os.path.join(
-    folder,
-    "Layer_3.xlsx"
-)
-
-save_folder = os.path.join(folder, "11_25_2026_3D_Force_Plots_45_layer_3")
-os.makedirs(save_folder, exist_ok=True)
-
-
 excel_file = (
     r"C:\UsersC:\Users\Folder_name\File_Name\Layer_Name.xlsx"
 
@@ -34,6 +20,8 @@ excel_file = (
 save_folder = (
     r"C:\Users\Folder_name\File_Name"
 )
+
+os.makedirs(save_folder, exist_ok=True)
 
 # ============================================================
 # 2. USER SETTINGS
