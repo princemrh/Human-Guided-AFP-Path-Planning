@@ -43,7 +43,3 @@ graph TD
     classDef step fill:#E8F0FA,stroke:#315B8A,stroke-width:1.5px,color:#17365D;
     class A,B,C,D,E step;
 ```
-
-    classDef step fill:#E8F0FA,stroke:#315B8A,stroke-width:1.5px,color:#17365D;
-    class A,B,C,D,E,F step;
-```
