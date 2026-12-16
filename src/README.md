@@ -29,7 +29,9 @@ Before executing any physical robot motion, verify the generated trajectories, c
 ## Framework Workflow
 
 ```mermaid
-graph LR
+%%{init: {"flowchart": {"wrappingWidth": 420, "minNodeWidth": 420, "padding": 20, "rankSpacing": 35}, "themeVariables": {"fontSize": "16px"}}}%%
+
+graph TD
     A["Human-Guided Demonstration and Recording"]
     B["Reference Path Regularization"]
     C["Neighboring Tow Path Generation"]
@@ -37,9 +39,8 @@ graph LR
     E["Robot Execution"]
     F["Data Analysis"]
 
-    A --> B
-    B --> C
-    C --> D
-    D --> E
-    E --> F
+    A --> B --> C --> D --> E --> F
+
+    classDef step fill:#E8F0FA,stroke:#315B8A,stroke-width:1.5px,color:#17365D;
+    class A,B,C,D,E,F step;
 ```
