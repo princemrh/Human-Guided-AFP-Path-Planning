@@ -25,6 +25,16 @@ excel_file = os.path.join(
 save_folder = os.path.join(folder, "11_25_2026_3D_Force_Plots_45_layer_3")
 os.makedirs(save_folder, exist_ok=True)
 
+
+excel_file = (
+    r"C:\UsersC:\Users\Folder_name\File_Name\Layer_Name.xlsx"
+
+)
+
+save_folder = (
+    r"C:\Users\Folder_name\File_Name"
+)
+
 # ============================================================
 # 2. USER SETTINGS
 # ============================================================
