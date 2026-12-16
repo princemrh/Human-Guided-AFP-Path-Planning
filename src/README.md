@@ -26,12 +26,20 @@ The scripts should be used according to the workflow described above. Robot comm
 
 Before executing any physical robot motion, verify the generated trajectories, coordinate systems, tool configurations, and safety settings.
 
-flowchart TD
-    A[Human-Guided Demonstration and Recording]
-    B[Reference Path Regularization]
-    C[Neighboring Tow Path Generation]
-    D[Post-Processing and Robot Program Generation]
-    E[Robot Execution]
-    F[Data Analysis]
+## Framework Workflow
 
-    A --> B --> C --> D --> E --> F
+```mermaid
+graph TD
+    A["Human-Guided Demonstration and Recording"]
+    B["Reference Path Regularization"]
+    C["Neighboring Tow Path Generation"]
+    D["Post-Processing and Robot Program Generation"]
+    E["Robot Execution"]
+    F["Data Analysis"]
+
+    A --> B
+    B --> C
+    C --> D
+    D --> E
+    E --> F
+```
